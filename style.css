@@ -1,0 +1,135 @@
+:root {
+  --fundo: #121212;
+  --texto: #fff;
+  --destaque: #00aaff;
+  --botao: #1f1f1f;
+  --botao-hover: #2c2c2c;
+}
+
+body {
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  text-align: center;
+}
+
+header {
+  background: #1e1e1e;
+  padding: 1rem;
+  box-shadow: 0 2px 6px #000;
+}
+
+header h1 {
+  margin: 0.5rem 0;
+}
+
+nav a {
+  color: var(--texto);
+  margin: 0 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover,
+nav a.ativo {
+  color: var(--destaque);
+}
+
+.calculadora {
+  margin: 2rem auto;
+  width: 90%;
+  max-width: 360px;
+  background: #1e1e1e;
+  border-radius: 16px;
+  padding: 1rem;
+  box-shadow: 0 0 10px #000;
+}
+
+#display {
+  width: 100%;
+  font-size: 2rem;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  background: #000;
+  color: var(--texto);
+  text-align: right;
+}
+
+.botoes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+button {
+  padding: 18px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 10px;
+  background: var(--botao);
+  color: var(--texto);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: var(--botao-hover);
+}
+
+.igual {
+  background: var(--destaque);
+  color: #000;
+}
+
+.zero {
+  grid-column: span 2;
+}
+
+.conteudo {
+  margin: 2rem auto;
+  width: 90%;
+  max-width: 500px;
+  background: #1e1e1e;
+  padding: 1.5rem;
+  border-radius: 16px;
+  box-shadow: 0 0 10px #000;
+}
+
+input, select {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+}
+.selects {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 10px 0;
+}
+select {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #000;
+  color: #fff;
+  font-size: 1rem;
+}
+
+select:focus {
+  outline: 2px solid var(--destaque);
+}
+
+section {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  border: 1px solid #333;
+  border-radius: 12px;
+  background: #1b1b1b;
+}
+

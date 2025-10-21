@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cálculos - CalcuVerso</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="scripts.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>📈 Cálculos Extras</h1>
+    <nav>
+      <a href="index.html">Calculadora</a>
+      <a href="conversores.html">Conversores</a>
+      <a href="calculos.html" class="ativo">Cálculos</a>
+      <a href="sobre.html">Sobre</a>
+    </nav>
+  </header>
+
+  <main class="conteudo">
+    <section>
+      <h2>Regra de Três</h2>
+      <p>Se A está para B, assim como C está para X:</p>
+      <input type="number" id="a" placeholder="A">
+      <input type="number" id="b" placeholder="B">
+      <input type="number" id="c" placeholder="C">
+      <button onclick="regraDeTres()">Calcular</button>
+      <p id="resultadoRegra"></p>
+    </section>
+
+    <section>
+      <h2>IMC</h2>
+      <input type="number" id="peso" placeholder="Peso (kg)">
+      <input type="number" id="altura" placeholder="Altura (m)">
+      <button onclick="calcularIMC()">Calcular</button>
+      <p id="resultadoIMC"></p>
+    </section>
+  </main>
+</body>
+</html>

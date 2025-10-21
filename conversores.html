@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conversores - CalcuVerso</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="scripts.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>🌐 Conversores</h1>
+    <nav>
+      <a href="index.html">Calculadora</a>
+      <a href="conversores.html" class="ativo">Conversores</a>
+      <a href="calculos.html">Cálculos</a>
+      <a href="sobre.html">Sobre</a>
+    </nav>
+  </header>
+
+  <main class="conteudo">
+
+    <!-- TEMPERATURA -->
+    <section>
+      <h2>🌡️ Conversor de Temperatura</h2>
+      <input type="number" id="tempInput" placeholder="Digite o valor">
+      <div class="selects">
+        <select id="tempDe">
+          <option value="C">Celsius (°C)</option>
+          <option value="F">Fahrenheit (°F)</option>
+          <option value="K">Kelvin (K)</option>
+        </select>
+        <span>→</span>
+        <select id="tempPara">
+          <option value="F">Fahrenheit (°F)</option>
+          <option value="C">Celsius (°C)</option>
+          <option value="K">Kelvin (K)</option>
+        </select>
+      </div>
+      <button onclick="converterTemperatura()">Converter</button>
+      <p id="resultadoTemp"></p>
+    </section>
+
+    <!-- DISTÂNCIA -->
+    <section>
+      <h2>📏 Conversor de Distância</h2>
+      <input type="number" id="distInput" placeholder="Digite o valor">
+      <div class="selects">
+        <select id="distDe">
+          <option value="m">Metros (m)</option>
+          <option value="km">Quilômetros (km)</option>
+          <option value="mi">Milhas (mi)</option>
+          <option value="yd">Jardas (yd)</option>
+          <option value="ft">Pés (ft)</option>
+          <option value="cm">Centímetros (cm)</option>
+        </select>
+        <span>→</span>
+        <select id="distPara">
+          <option value="km">Quilômetros (km)</option>
+          <option value="m">Metros (m)</option>
+          <option value="mi">Milhas (mi)</option>
+          <option value="yd">Jardas (yd)</option>
+          <option value="ft">Pés (ft)</option>
+          <option value="cm">Centímetros (cm)</option>
+        </select>
+      </div>
+      <button onclick="converterDistancia()">Converter</button>
+      <p id="resultadoDist"></p>
+    </section>
+
+    <!-- VELOCIDADE -->
+    <section>
+      <h2>💨 Conversor de Velocidade</h2>
+      <input type="number" id="velInput" placeholder="Digite o valor">
+      <div class="selects">
+        <select id="velDe">
+          <option value="ms">Metros por segundo (m/s)</option>
+          <option value="kmh">Quilômetros por hora (km/h)</option>
+          <option value="mph">Milhas por hora (mph)</option>
+          <option value="kn">Nós (kn)</option>
+        </select>
+        <span>→</span>
+        <select id="velPara">
+          <option value="kmh">Km/h</option>
+          <option value="ms">m/s</option>
+          <option value="mph">mph</option>
+          <option value="kn">Nós</option>
+        </select>
+      </div>
+      <button onclick="converterVelocidade()">Converter</button>
+      <p id="resultadoVel"></p>
+    </section>
+
+  </main>
+</body>
+</html>
